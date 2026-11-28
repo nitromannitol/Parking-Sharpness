@@ -71,8 +71,10 @@ status:
     1.3), the quenched odometer comparison (Theorem 1.4), the nearest hole and
     particle in dimensions at most three and the counterexample in dimensions
     at least five (Theorems 1.5 and 1.6), near criticality (Theorem 1.7), the
-    oriented walk (Theorem 1.8), and the lemmas and propositions of Sections 2
-    to 9 behind them, 41 paper statements in all. The manifest registers eleven
+    oriented walk (Theorem 1.8), and the results of Sections 2 to 11 behind
+    them: all 45 numbered results of the paper, 41 stated in Parking/Frozen/
+    and the four that rest on other works (Lemmas 3.1, 4.5 and 6.1 and Theorem
+    3.4) stated in Parking/External/. The manifest registers eleven
     cited propositions. ASSUMPTIONS.md records their statements and companion
     proofs. All eleven are proved with no hypothesis: Bernstein, multivariate
     Berry-Esseen, linear field scaling, spatial fixed-time tightness, the two
