@@ -1,6 +1,6 @@
 import Parking.Support.Transport
-import LatticeProb.Invariance
-import LatticeProb.Prob.CountableMeasurable
+import LatticeProb.Parking.Invariance
+import LatticeProb.Prob.ProductMeasuresAndResampling.CountableMeasurable
 
 /-!
 # Measurability from a countable partition

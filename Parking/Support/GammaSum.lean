@@ -1,7 +1,7 @@
 import Parking.Support.HeatMoments
 import Parking.Support.Odometer
 import LatticeProb.Graph.Zd
-import LatticeProb.Walk.Shells
+import LatticeProb.Walk.GreenAndPotential.Shells
 import Parking.Support.Walk
 import Parking.External.GreenGradient
 

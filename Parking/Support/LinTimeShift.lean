@@ -1,7 +1,7 @@
 import Parking.Support.GreenBridge
 import Parking.Support.Kernel
-import LatticeProb.Walk.GreenSq
-import LatticeProb.Walk.VarianceScale
+import LatticeProb.Walk.GreenAndPotential.GreenSq
+import LatticeProb.Walk.GreenAndPotential.VarianceScale
 
 /-!
 # The two-time comparison of the truncated Green function

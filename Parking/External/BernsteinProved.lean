@@ -1,5 +1,5 @@
 import Parking.External.Bernstein
-import LatticeProb.Prob.BernsteinJoint
+import LatticeProb.Prob.BernsteinMomentBounds.BernsteinJoint
 
 /-!
 # Martingale Bernstein inequalities

@@ -1,5 +1,5 @@
 import Parking.Support.Continuum
-import LatticeProb.WhiteNoise
+import LatticeProb.Prob.SpaceTimeWhiteNoise.WhiteNoise
 import LatticeProb.Prob.Scaling.TaylorSecondDiff
 
 /-!

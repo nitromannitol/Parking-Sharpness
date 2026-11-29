@@ -1,4 +1,4 @@
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 import Parking.Support.ConfMonotone
 import Parking.Support.DensityCompare
 

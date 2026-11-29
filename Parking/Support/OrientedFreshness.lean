@@ -1,5 +1,5 @@
 import Parking.Support.OrientedOdometerMeasurable
-import LatticeProb.Prob.Coordinate
+import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
 
 /-!
 # Independence from outgoing instructions and higher-layer scenery

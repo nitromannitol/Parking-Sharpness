@@ -1,4 +1,4 @@
-import LatticeProb.ParticleDriven
+import LatticeProb.Parking.ParticleDriven
 import Parking.Support.Reads
 
 /-!

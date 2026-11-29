@@ -1,7 +1,7 @@
 import Parking.Support.TightKolmogorov
 import Parking.Support.BinomialConvolution
 import Parking.Support.CriticalLawReal
-import LatticeProb.Prob.CoordIntegral
+import LatticeProb.Prob.ProductMeasuresAndResampling.CoordIntegral
 
 /-!
 # Green-function cross sums for the covariance

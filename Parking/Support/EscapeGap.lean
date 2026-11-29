@@ -1,6 +1,6 @@
 import Parking.Support.EscapePotential
-import LatticeProb.Walk.GreenIdentity
-import LatticeProb.Walk.Decomp
+import LatticeProb.Walk.GreenAndPotential.GreenIdentity
+import LatticeProb.Walk.SimpleRandomWalkKernels.Decomp
 
 /-!
 # A uniform gap in the escape potential

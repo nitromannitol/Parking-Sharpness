@@ -1,5 +1,5 @@
 import Parking.Support.BlockTools
-import LatticeProb.Walk.RangeSecond
+import LatticeProb.Walk.SimpleRandomWalkKernels.RangeSecond
 
 /-!
 # `eq:stopping-blocks`: the block decomposition of the reward

@@ -1,6 +1,6 @@
 import Parking.Support.PinnedSceneryFinite
 import Parking.Support.SinkField
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 
 /-!
 # Subgaussianity and moment bound for the sink scenery contribution

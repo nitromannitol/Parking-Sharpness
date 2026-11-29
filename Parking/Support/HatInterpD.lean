@@ -1,4 +1,4 @@
-import LatticeProb.Site
+import LatticeProb.Lattice.Site
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Topology.MetricSpace.Lipschitz
 import Mathlib.Topology.Algebra.Monoid

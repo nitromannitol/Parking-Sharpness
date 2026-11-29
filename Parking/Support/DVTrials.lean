@@ -1,6 +1,6 @@
 import Parking.Support.DVHitting
-import LatticeProb.Walk.Markov
-import LatticeProb.Walk.Range
+import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
+import LatticeProb.Walk.SimpleRandomWalkKernels.Range
 
 /-!
 # Trials in porous boxes

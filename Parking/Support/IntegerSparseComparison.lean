@@ -1,5 +1,5 @@
-import LatticeProb.Prob.IntegerConvexMinorant
-import LatticeProb.Prob.ConvexProduct
+import LatticeProb.Prob.MomentInequalities.IntegerConvexMinorant
+import LatticeProb.Prob.MomentInequalities.ConvexProduct
 import Parking.Support.UConvex
 import Parking.Support.SparseLaw
 

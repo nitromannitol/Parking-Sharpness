@@ -1,5 +1,5 @@
 import Mathlib
-import LatticeProb.Prob.BrownianContAll
+import LatticeProb.Prob.KolmogorovChentsovContinuity.BrownianContAll
 import Parking.Basic
 
 /-!

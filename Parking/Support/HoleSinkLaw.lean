@@ -2,7 +2,7 @@ import Parking.Support.HoleSinkEvent
 import Parking.Support.TableHoleLaw
 import Parking.Support.NoArrivalJoint
 import Parking.Support.ClosePair
-import LatticeProb.Prob.Coordinate
+import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
 
 /-!
 # The sparse surviving-hole probability factors through the sink no-arrival probability

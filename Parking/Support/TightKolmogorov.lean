@@ -1,7 +1,7 @@
 import Parking.Support.TightInterp
 import Parking.Support.TightReward
 import LatticeProb.Prob.Scaling.PolyGrowth
-import LatticeProb.KolmogorovChentsov
+import LatticeProb.Analysis.KolmogorovChentsov
 
 /-!
 # The uniform Kolmogorov moment bound of the box reward field

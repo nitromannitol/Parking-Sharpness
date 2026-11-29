@@ -1,6 +1,6 @@
 import Parking.Support.Relabel
 import Parking.Support.NoiseSplice
-import LatticeProb.Prob.ZeroOne
+import LatticeProb.Prob.ErgodicTheorems.ZeroOne
 
 /-!
 # The law of relabeled noise

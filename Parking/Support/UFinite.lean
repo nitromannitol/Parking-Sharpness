@@ -1,6 +1,6 @@
-import LatticeProb.Prob.ConvexProduct
+import LatticeProb.Prob.MomentInequalities.ConvexProduct
 import Parking.Support.UConvex
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 
 /-!
 # Finite dependence and convex comparison of sandpile odometers

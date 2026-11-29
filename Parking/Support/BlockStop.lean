@@ -1,5 +1,5 @@
 import Parking.Support.Walk
-import LatticeProb.Walk.Markov
+import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
 import LatticeProb.Graph.ZdRepresentation
 import Parking.External.Stopping
 import Parking.Support.UFinite

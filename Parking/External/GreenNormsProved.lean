@@ -31,9 +31,9 @@ Green kernel (`eq:green-norms`), proved rather than assumed.
 import Parking.External.GreenNorms
 import Parking.Support.WMartingale
 import Parking.Support.GreenBridge
-import LatticeProb.Walk.VarianceScale
-import LatticeProb.Walk.SRWGreenSup
-import LatticeProb.Walk.SRWDiag
+import LatticeProb.Walk.GreenAndPotential.VarianceScale
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWGreenSup
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWDiag
 
 open Filter Topology
 

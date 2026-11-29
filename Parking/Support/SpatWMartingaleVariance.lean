@@ -2,7 +2,7 @@ import Parking.Support.SpatWMartingale
 import LatticeProb.Walk.RiemannLattice
 import Parking.Support.Continuum
 import Parking.Support.Measurability
-import LatticeProb.WhiteNoise
+import LatticeProb.Prob.SpaceTimeWhiteNoise.WhiteNoise
 import Parking.Support.MatchedUniform
 import Parking.Frozen.Growth
 import LatticeProb.Prob.Scaling.Telescope

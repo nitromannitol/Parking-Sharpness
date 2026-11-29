@@ -2,7 +2,7 @@ import Parking.Support.RangeResolvent
 import LatticeProb.Graph.ExitTime
 import LatticeProb.Graph.WalkAverage
 import LatticeProb.Walk.GreenTwoSided.Kernels
-import LatticeProb.Walk.SRWSup
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWSup
 
 /-!
 # Confinement to a fixed finite set

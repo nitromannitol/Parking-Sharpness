@@ -1,7 +1,7 @@
 import Parking.Support.WMartingale
 import Parking.Support.Agree
 import Parking.Support.Exposure
-import LatticeProb.Prob.Exploration
+import LatticeProb.Prob.ProductMeasuresAndResampling.Exploration
 
 /-!
 # The exploration of `lem:w-martingale`

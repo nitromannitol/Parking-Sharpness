@@ -1,5 +1,5 @@
 import Parking.Support.Range
-import LatticeProb.Prob.NearFamily
+import LatticeProb.Prob.MomentInequalities.NearFamily
 
 /-!
 # Near-critical hypotheses and rate quantities

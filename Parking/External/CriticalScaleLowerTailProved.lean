@@ -1,7 +1,7 @@
 import Parking.External.CriticalScaleLowerTail
 import Parking.Support.NearestCriticalNormalization
 import Parking.External.VarianceScale
-import LatticeProb.Walk.ExteriorDirichlet
+import LatticeProb.Walk.SimpleRandomWalkKernels.ExteriorDirichlet
 import Parking.Support.MeanPos
 import Sandpile.Support.CriticalAssembly
 

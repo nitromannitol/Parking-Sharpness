@@ -1,6 +1,6 @@
 import Parking.Support.SpatWTaylorRemainder
 import Parking.Support.SpatWRiemann
-import LatticeProb.WhiteNoise
+import LatticeProb.Prob.SpaceTimeWhiteNoise.WhiteNoise
 import Parking.Support.Continuum
 import LatticeProb.Prob.Scaling.VanishingMassError
 

@@ -1,6 +1,6 @@
 import Parking.Support.Near
-import LatticeProb.Walk.SRWDiag
-import LatticeProb.Walk.RangeSecond
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWDiag
+import LatticeProb.Walk.SimpleRandomWalkKernels.RangeSecond
 
 /-!
 # The expected range of the walk from below

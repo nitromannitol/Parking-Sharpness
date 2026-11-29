@@ -1,5 +1,5 @@
 import Parking.Support.WFiltration
-import LatticeProb.Prob.CoordIntegral
+import LatticeProb.Prob.ProductMeasuresAndResampling.CoordIntegral
 
 /-!
 # The conditional mean of the increments vanishes

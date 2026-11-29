@@ -1,10 +1,10 @@
-import LatticeProb.Site
-import LatticeProb.IID
-import LatticeProb.ParticleHole
-import LatticeProb.Rank
-import LatticeProb.ParticleHoleLemmas
-import LatticeProb.Walk.SRW
-import LatticeProb.Walk.Shells
+import LatticeProb.Lattice.Site
+import LatticeProb.Prob.ProductMeasuresAndResampling.IID
+import LatticeProb.Parking.ParticleHole
+import LatticeProb.Combinatorics.Finset.Rank
+import LatticeProb.Parking.ParticleHoleLemmas
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
+import LatticeProb.Walk.GreenAndPotential.Shells
 
 /-!
 # The parking model

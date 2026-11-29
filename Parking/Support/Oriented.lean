@@ -1,5 +1,5 @@
 import Parking.Support.Kernel
-import LatticeProb.Walk.BinomLaw
+import LatticeProb.Walk.LocalLimitTheorem.BinomLaw
 
 /-!
 # The oriented walk: layer laws and the binomial law in dimension two

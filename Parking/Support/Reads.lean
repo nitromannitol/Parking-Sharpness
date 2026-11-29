@@ -1,4 +1,4 @@
-import LatticeProb.ReadIndex
+import LatticeProb.Parking.ReadIndex
 import Parking.Support.Measurability
 import Parking.Support.Deferred
 import Parking.Support.Parallel

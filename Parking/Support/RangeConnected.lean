@@ -1,5 +1,5 @@
 import Parking.Support.RangeFixedSet
-import LatticeProb.Prob.Percolation.Peierls.Animals
+import LatticeProb.Percolation.Peierls.Animals
 
 /-!
 # Connectedness of the walk range

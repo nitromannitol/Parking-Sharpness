@@ -1,5 +1,5 @@
 import Parking.Support.LinearSceneryMoment
-import LatticeProb.Prob.MapPi
+import LatticeProb.Prob.ProductMeasuresAndResampling.MapPi
 
 /-!
 # Moments of centered sums under independent coordinate laws

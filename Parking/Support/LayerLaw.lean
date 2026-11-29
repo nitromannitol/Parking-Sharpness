@@ -1,4 +1,4 @@
-import LatticeProb.Prob.Splice
+import LatticeProb.Prob.ProductMeasuresAndResampling.Splice
 
 /-!
 # Independent input tables revealed one round at a time

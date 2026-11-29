@@ -1,6 +1,6 @@
 import Parking.Support.NearestGreen
 import Parking.Support.RoundHitting
-import LatticeProb.Walk.ExteriorDirichlet
+import LatticeProb.Walk.SimpleRandomWalkKernels.ExteriorDirichlet
 
 /-!
 # The Green potential and its decrement under one fresh direction

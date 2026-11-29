@@ -1,5 +1,5 @@
-import LatticeProb.Prob.LpSmooth
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.LpSmooth
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 
 /-!
 # A square-function estimate for finite centered linear combinations

@@ -1,4 +1,4 @@
-import LatticeProb.Prob.Coordinate
+import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
 
 /-!
 # Erasure invariance implies independence

@@ -1,5 +1,5 @@
 import Parking.Support.Measurability
-import LatticeProb.Walk.SRW
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
 
 /-!
 # The hole-closer event as a measurable set

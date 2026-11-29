@@ -1,4 +1,4 @@
-import LatticeProb.Prob.Splice
+import LatticeProb.Prob.ProductMeasuresAndResampling.Splice
 
 /-!
 # Almost-sure properties under atom updates

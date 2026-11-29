@@ -1,7 +1,7 @@
 import Parking.Support.LinBox
 import Parking.Support.FinsetReindex
-import LatticeProb.Prob.WeightedConc
-import LatticeProb.Walk.GreenPointwise
+import LatticeProb.Prob.MomentInequalities.WeightedConc
+import LatticeProb.Walk.GreenAndPotential.GreenPointwise
 
 /-!
 # Two-point, two-time concentration of the linear field

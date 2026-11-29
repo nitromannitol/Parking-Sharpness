@@ -1,8 +1,8 @@
 import Parking.Support.GreenBridge
 import Parking.Support.Range
 import Parking.Support.GammaSum
-import LatticeProb.Walk.GreenPointwise
-import LatticeProb.Walk.HitProb
+import LatticeProb.Walk.GreenAndPotential.GreenPointwise
+import LatticeProb.Walk.GreenAndPotential.HitProb
 
 /-!
 # Green-function identities and bubble decay

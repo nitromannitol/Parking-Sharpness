@@ -1,5 +1,5 @@
 import Parking.Support.ContOrientedLimit
-import LatticeProb.Prob.ChentsovPiModification
+import LatticeProb.Prob.KolmogorovChentsovContinuity.ChentsovPiModification
 
 /-!
 # The jointly continuous modification of the space-time noise field

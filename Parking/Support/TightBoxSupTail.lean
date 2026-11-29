@@ -15,7 +15,7 @@ geometric ratio `θ = 2 ^ (3 - p / 4) < 1`, making the resulting series
 -/
 import Parking.Support.TightBoxSupMoment
 import LatticeProb.Prob.Scaling.PolyGrowth
-import LatticeProb.WeightedJensen
+import LatticeProb.Analysis.WeightedJensen
 
 open LatticeProb.WeightedJensen (jensenRatio jensenRatio_lt_one jensenRatio_pos
     jensenRatio_rpow_one_sub jensenRatio_rpow_one_sub_mul_lt_one

@@ -1,5 +1,5 @@
 import Parking.External.HeatStrongMinimum
-import LatticeProb.Analysis.HeatStrongMinimum
+import LatticeProb.Analysis.HeatEquation.HeatStrongMinimum
 
 /-!
 # The strong minimum principle, proved

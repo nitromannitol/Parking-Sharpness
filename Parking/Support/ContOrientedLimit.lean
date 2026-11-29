@@ -1,8 +1,8 @@
-import LatticeProb.ContinuumHeatKernel
+import LatticeProb.Prob.ContinuumHeatKernel
 import Parking.Support.Continuum
 import LatticeProb.Gauss.WhiteNoise
 import LatticeProb.Gauss.BrownianCont
-import LatticeProb.ContinuumNoiseField
+import LatticeProb.Prob.SpaceTimeWhiteNoise.ContinuumNoiseField
 
 /-!
 # The limit random variable `U(T)` of the directed scaling limit

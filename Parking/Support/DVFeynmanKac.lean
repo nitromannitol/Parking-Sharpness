@@ -1,7 +1,7 @@
 import Parking.Support.DVSoftKilling
 import Parking.Support.DVConfine
 import LatticeProb.Graph.WalkLemmas
-import LatticeProb.ParticleHoleLemmas
+import LatticeProb.Parking.ParticleHoleLemmas
 
 /-!
 # The walk killed softly outside a set

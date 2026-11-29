@@ -1,6 +1,6 @@
-import LatticeProb.ContinuumStoppingBounds
+import LatticeProb.Prob.ContinuumStoppingBounds
 import Parking.Support.ContOrientedLimit
-import LatticeProb.ContinuumStoppingValue
+import LatticeProb.Prob.ContinuumStoppingValue
 import Parking.Support.ContSpatialValue
 
 /-!

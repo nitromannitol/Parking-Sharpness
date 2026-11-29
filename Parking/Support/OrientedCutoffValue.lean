@@ -1,9 +1,9 @@
-import LatticeProb.ExtendedMapping
+import LatticeProb.Prob.MarkovAndConditionalLaws.ExtendedMapping
 import Parking.Support.OrientedValueLipschitz
 import Parking.External.OrientedStoppingStability
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Topology.Order.ProjIcc
-import LatticeProb.BoxClamp
+import LatticeProb.Analysis.BoxClamp
 
 /-!
 # Cutoff optimal-stopping values

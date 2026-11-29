@@ -1,5 +1,5 @@
 import Parking.Support.UpperStep
-import LatticeProb.Prob.LpSmooth
+import LatticeProb.Prob.MomentInequalities.LpSmooth
 
 /-!
 # Finite power norms

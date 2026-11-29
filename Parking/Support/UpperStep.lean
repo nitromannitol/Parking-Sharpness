@@ -1,5 +1,5 @@
 import Parking.Support.WMomentProof
-import LatticeProb.MomentNorm
+import LatticeProb.Prob.MomentInequalities.MomentNorm
 
 /-!
 # The analytic core of Step 1 of `thm:upper`

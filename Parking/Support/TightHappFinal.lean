@@ -4,11 +4,11 @@ import Parking.Support.TightHappCauchySchwarz
 import Parking.Support.OrientedTwoMean
 import Parking.Support.OrientedLaw
 import Parking.Support.TightYCutoff
-import LatticeProb.Prob.ConvexOrder
-import LatticeProb.Prob.Laplace
-import LatticeProb.Prob.ExpTail
+import LatticeProb.Prob.MomentInequalities.ConvexOrder
+import LatticeProb.Prob.MomentInequalities.Laplace
+import LatticeProb.Prob.MomentInequalities.ExpTail
 import Parking.Support.CriticalLawReal
-import LatticeProb.Prob.ConvexProduct
+import LatticeProb.Prob.MomentInequalities.ConvexProduct
 import Parking.Support.UConvex
 import Parking.Support.OrientedMeanLimit
 import Parking.Support.OrientedScalingCutoff

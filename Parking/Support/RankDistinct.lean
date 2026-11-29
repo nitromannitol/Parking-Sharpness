@@ -1,5 +1,5 @@
 import Parking.Support.Pathwise
-import LatticeProb.Invariance
+import LatticeProb.Parking.Invariance
 
 /-!
 # Almost-sure distinctness of the uniform variables

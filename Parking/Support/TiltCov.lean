@@ -1,5 +1,5 @@
 import Parking.Support.TiltProduct
-import LatticeProb.Prob.ExpFamily
+import LatticeProb.Prob.UpcrossingsAndWilliamsDecomposition.ExpFamily
 import Parking.Support.ProductBound
 
 /-!

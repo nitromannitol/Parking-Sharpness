@@ -1,5 +1,5 @@
 import Parking.External.HeatInteriorRegularity
-import LatticeProb.Analysis.HeatParking
+import LatticeProb.Analysis.HeatEquation.HeatParking
 
 /-!
 # Interior regularity for the heat operator, proved

@@ -1,4 +1,4 @@
-import LatticeProb.ContinuumHeatKernel
+import LatticeProb.Prob.ContinuumHeatKernel
 import Parking.Support.Continuum
 
 /-!

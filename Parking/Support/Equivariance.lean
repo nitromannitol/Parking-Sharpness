@@ -1,5 +1,5 @@
 import Parking.Support.Measurability
-import LatticeProb.Equivariance
+import LatticeProb.Parking.Equivariance
 
 /-!
 # Translation equivariance of the particle-hole process

@@ -1,5 +1,5 @@
 import Parking.Support.WalkShiftInvariance
-import LatticeProb.Prob.MapPi
+import LatticeProb.Prob.ProductMeasuresAndResampling.MapPi
 
 /-!
 # Coordinate reflections of the parking walk

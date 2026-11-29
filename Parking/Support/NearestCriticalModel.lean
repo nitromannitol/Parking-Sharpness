@@ -1,8 +1,8 @@
 import Parking.Basic
-import LatticeProb.Walk.LatticeGreen
+import LatticeProb.Walk.GreenAndPotential.LatticeGreen
 import Mathlib.Probability.Distributions.Gaussian.Multivariate
-import LatticeProb.Walk.Correlation
-import LatticeProb.Walk.VarianceScale
+import LatticeProb.Walk.GreenAndPotential.Correlation
+import LatticeProb.Walk.GreenAndPotential.VarianceScale
 
 /-!
 # The mass normalization of the cited critical lower-tail theorem

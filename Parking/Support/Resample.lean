@@ -1,5 +1,5 @@
 import Parking.Support.CriticalQuadratic
-import LatticeProb.Prob.MapPi
+import LatticeProb.Prob.ProductMeasuresAndResampling.MapPi
 
 /-!
 # Step 1 of `lem:critical-density`: the resampled configuration

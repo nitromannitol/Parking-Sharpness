@@ -4,7 +4,7 @@ import Parking.Support.TwoHoleConstants
 import Parking.Support.DiscountSplit
 import Parking.Support.HoleKernelBound
 import Parking.Support.HoleTail
-import LatticeProb.Walk.RangeSecond
+import LatticeProb.Walk.SimpleRandomWalkKernels.RangeSecond
 
 /-!
 # The two-hole estimate

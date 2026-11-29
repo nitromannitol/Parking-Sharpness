@@ -1,6 +1,6 @@
 import Parking.Basic
-import LatticeProb.Walk.SRW
-import LatticeProb.ParticleHoleLemmas
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
+import LatticeProb.Parking.ParticleHoleLemmas
 
 /-!
 # Orthant cubes and the graph-distance comparison

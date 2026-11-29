@@ -2,7 +2,7 @@ import Parking.Support.RoundFresh
 import Parking.Support.LayerHitting
 import Parking.Support.UBound
 import Parking.Support.RangeHitting
-import LatticeProb.Prob.MapPi
+import LatticeProb.Prob.ProductMeasuresAndResampling.MapPi
 
 /-!
 # Two-particle hitting comparison across rounds

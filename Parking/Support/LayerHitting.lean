@@ -1,5 +1,5 @@
 import Parking.Support.LayerLaw
-import LatticeProb.Walk.HitProb
+import LatticeProb.Walk.GreenAndPotential.HitProb
 
 /-!
 # A finite-horizon hitting bound from fresh layers

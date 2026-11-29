@@ -1,5 +1,5 @@
 import Parking.Support.Walk
-import LatticeProb.Walk.SRW
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
 
 /-!
 # The truncated Green function of this repository is the library's

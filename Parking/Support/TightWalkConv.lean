@@ -1,5 +1,5 @@
 import Parking.Support.TightWalk
-import LatticeProb.ContinuumQuarterBrownian
+import LatticeProb.Prob.ContinuumQuarterBrownian
 import Parking.Support.ContOrientedLimit
 import LatticeProb.Prob.Scaling.CramerWold
 import Mathlib.MeasureTheory.Measure.Portmanteau

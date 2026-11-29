@@ -2,7 +2,7 @@ import Parking.Support.GammaSum
 import Parking.Support.LinTimeShift
 import Parking.Support.Odometer
 import Parking.External.GreenGradient
-import LatticeProb.Walk.GreenPointwise
+import LatticeProb.Walk.GreenAndPotential.GreenPointwise
 
 /-!
 # Space-direction two-point Green function comparison

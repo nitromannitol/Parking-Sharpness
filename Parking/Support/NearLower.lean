@@ -1,4 +1,4 @@
-import LatticeProb.Prob.TwoPointOrder
+import LatticeProb.Prob.MomentInequalities.TwoPointOrder
 import Parking.Support.MeanHorizonStep1
 import Parking.Support.CriticalLawReal
 import Parking.Support.CriticalChain

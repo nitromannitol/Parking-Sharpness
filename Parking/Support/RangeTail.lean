@@ -1,6 +1,6 @@
 import Parking.Support.RangeMean
-import LatticeProb.Prob.PaleyZygmund
-import LatticeProb.Prob.CountableMeasurable
+import LatticeProb.Prob.MomentInequalities.PaleyZygmund
+import LatticeProb.Prob.ProductMeasuresAndResampling.CountableMeasurable
 
 /-!
 # Paley-Zygmund for the range

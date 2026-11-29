@@ -6,7 +6,7 @@ import Parking.Support.UMoment
 import Parking.Support.URealMoment
 import Parking.External.SandpileGrowth
 import Parking.External.GreenNorms
-import LatticeProb.Prob.NearFamily
+import LatticeProb.Prob.MomentInequalities.NearFamily
 
 /-!
 # Step 1 of `lem:mean-horizon`

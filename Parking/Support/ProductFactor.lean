@@ -1,5 +1,5 @@
 import Parking.Support.ProductReveal
-import LatticeProb.Prob.Coordinate
+import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
 
 /-!
 # Factorizing a bounded product expectation across reveals

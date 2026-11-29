@@ -1,7 +1,7 @@
 import Parking.Support.CountFiltration
 import Parking.Support.Tilt
 import Parking.Support.ProductFactor
-import LatticeProb.Prob.Reveal
+import LatticeProb.Prob.ProductMeasuresAndResampling.Reveal
 
 /-!
 # Exponential density of the tilted product law

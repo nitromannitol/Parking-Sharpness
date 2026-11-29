@@ -1,6 +1,6 @@
 import Parking.Support.SceneryFinite
 import Parking.Support.SparseLaw
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 
 /-!
 # The scenery moment bound under a general prior law

@@ -1,6 +1,6 @@
 import Parking.Support.OneParticle
 import Parking.Support.Error
-import LatticeProb.Prob.InfinitePiSplit
+import LatticeProb.Prob.ProductMeasuresAndResampling.InfinitePiSplit
 
 /-!
 # Lemma 5.1: the corrected odometer stays within `w^\star`

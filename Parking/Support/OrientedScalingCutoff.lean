@@ -1,4 +1,4 @@
-import LatticeProb.WeakLimit
+import LatticeProb.Prob.WeakConvergenceAndTightness.WeakLimit
 import Parking.Support.OrientedScalingOne
 
 /-!

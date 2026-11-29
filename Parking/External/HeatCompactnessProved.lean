@@ -1,5 +1,5 @@
 import Parking.External.HeatCompactness
-import LatticeProb.Analysis.HeatParking
+import LatticeProb.Analysis.HeatEquation.HeatParking
 
 /-!
 # Compactness of classical heat solutions, proved

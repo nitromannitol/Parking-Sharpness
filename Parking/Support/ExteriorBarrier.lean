@@ -1,6 +1,6 @@
 import Parking.Support.SubharmonicMaximum
 import Parking.Support.NearestGreen
-import LatticeProb.Walk.ExteriorDirichlet
+import LatticeProb.Walk.SimpleRandomWalkKernels.ExteriorDirichlet
 
 /-!
 # Exterior barrier comparison

@@ -1,4 +1,4 @@
-import LatticeProb.Prob.Coordinate
+import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
 
 /-!
 # Factoring against an updated coordinate

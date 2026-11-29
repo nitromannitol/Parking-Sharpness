@@ -1,5 +1,5 @@
 import Parking.Support.WExploration
-import LatticeProb.Prob.ExplorationCond
+import LatticeProb.Prob.ProductMeasuresAndResampling.ExplorationCond
 
 /-!
 # The exploration reads only what it has revealed

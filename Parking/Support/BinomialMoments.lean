@@ -1,5 +1,5 @@
 import Parking.Support.BinomialConvolution
-import LatticeProb.Prob.ConvexOrder
+import LatticeProb.Prob.MomentInequalities.ConvexOrder
 
 /-!
 # Centered moments of the fair binomial law

@@ -1,6 +1,6 @@
 import Parking.Support.LinearFourthLower
-import LatticeProb.Prob.LinearConvex
-import LatticeProb.Prob.ConvexProduct
+import LatticeProb.Prob.MomentInequalities.LinearConvex
+import LatticeProb.Prob.MomentInequalities.ConvexProduct
 import Parking.Support.UConvex
 import Parking.Support.SparseParameter
 

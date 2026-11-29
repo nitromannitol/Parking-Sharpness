@@ -1,5 +1,5 @@
 import Parking.Support.GreenBridge
-import LatticeProb.Walk.SRWGreenGrad
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWGreenGrad
 
 /-!
 # The Green function gradient bound

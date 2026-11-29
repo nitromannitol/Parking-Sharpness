@@ -1,5 +1,5 @@
 import Parking.Support.MatchedBellman
-import LatticeProb.Walk.Shells
+import LatticeProb.Walk.GreenAndPotential.Shells
 import Parking.Support.Walk
 import Parking.Support.Comparison
 

@@ -1,6 +1,6 @@
 import Parking.Support.RangeBoxIteration
 import Parking.Support.TailRangeBounds
-import LatticeProb.Walk.Shells
+import LatticeProb.Walk.GreenAndPotential.Shells
 
 /-!
 # Confinement and the range moment

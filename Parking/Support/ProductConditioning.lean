@@ -1,4 +1,4 @@
-import LatticeProb.Prob.Splice
+import LatticeProb.Prob.ProductMeasuresAndResampling.Splice
 
 /-!
 # The coordinate sub-sigma-algebra and partial integration as conditional expectation

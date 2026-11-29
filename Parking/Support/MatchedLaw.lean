@@ -1,6 +1,6 @@
 import Parking.Support.Matched
 import Parking.Support.LayerLaw
-import LatticeProb.Prob.Blocks
+import LatticeProb.Prob.MomentInequalities.Blocks
 
 /-!
 # Marginal law of the common-table particle construction

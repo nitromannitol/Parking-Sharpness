@@ -1,7 +1,7 @@
 import Parking.Support.MatchedPriority
 import Parking.Support.MeanLaw
 import Parking.Support.InstructionField
-import LatticeProb.Prob.InfinitePiSplit
+import LatticeProb.Prob.ProductMeasuresAndResampling.InfinitePiSplit
 
 /-!
 # A Bellman equation for the mean odometer

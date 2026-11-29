@@ -1,6 +1,6 @@
 import Parking.Support.UpperStep
-import LatticeProb.Prob.PaleyZygmund
-import LatticeProb.Prob.Moments
+import LatticeProb.Prob.MomentInequalities.PaleyZygmund
+import LatticeProb.Prob.MomentInequalities.Moments
 
 /-!
 # The Paley-Zygmund first-moment bound

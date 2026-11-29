@@ -1,6 +1,6 @@
 import Parking.Support.TightKolmogorov
 import Parking.Support.TightBoxMoment
-import LatticeProb.Prob.ChentsovPiModification
+import LatticeProb.Prob.KolmogorovChentsovContinuity.ChentsovPiModification
 
 /-!
 # The `Yfield` dyadic-chaining moment bound

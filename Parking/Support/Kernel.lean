@@ -1,5 +1,5 @@
 import Parking.Support.Walk
-import LatticeProb.Walk.LatticeKernel
+import LatticeProb.Walk.LocalLimitTheorem.LatticeKernel
 
 /-!
 # Lattice kernels

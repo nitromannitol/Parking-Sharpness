@@ -6,7 +6,7 @@ import Parking.Support.UConcBridge
 import Parking.Support.CriticalLawReal
 import Parking.Support.LinCovariance
 import Parking.External.CriticalScaleLowerTailProved
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 import Sandpile.Support.HeatPotentialDefs
 import Sandpile.Support.ContVectorCLT
 import Sandpile.Support.ContContinuumMCT

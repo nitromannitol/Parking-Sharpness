@@ -1,5 +1,5 @@
 import Parking.Support.ScalSpatialSnell
-import LatticeProb.Prob.CondExpParam
+import LatticeProb.Prob.MarkovAndConditionalLaws.CondExpParam
 import Parking.Support.Continuum
 
 /-!

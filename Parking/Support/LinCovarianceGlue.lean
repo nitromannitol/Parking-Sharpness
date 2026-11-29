@@ -2,7 +2,7 @@ import Parking.Support.LinCovariance
 import Parking.Support.LinPotentialSum
 import Parking.Support.LinTimeShift
 import Parking.Support.SpatGreenShift
-import LatticeProb.Walk.GreenPointwise
+import LatticeProb.Walk.GreenAndPotential.GreenPointwise
 
 /-!
 # The covariance of the linear membrane field, closed form

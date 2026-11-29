@@ -1,5 +1,5 @@
 import Parking.Support.ScalNoiseModification
-import LatticeProb.Prob.CondExpParam
+import LatticeProb.Prob.MarkovAndConditionalLaws.CondExpParam
 
 /-!
 # The dyadic Snell recursion for continuum optimal stopping

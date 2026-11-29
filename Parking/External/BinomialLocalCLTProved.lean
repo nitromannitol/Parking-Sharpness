@@ -1,5 +1,5 @@
 import Parking.External.BinomialLocalCLT
-import LatticeProb.Walk.BinomialLocalCLT
+import LatticeProb.Walk.LocalLimitTheorem.BinomialLocalCLT
 
 /-!
 # The one-dimensional local CLT, proved

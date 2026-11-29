@@ -1,6 +1,6 @@
 import Parking.Support.OrientedCollision
 import Parking.Support.BinomialNorm
-import LatticeProb.Walk.SRWDiag
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWDiag
 
 /-!
 # Two-sided directed layer norms

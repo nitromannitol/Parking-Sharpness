@@ -2,7 +2,7 @@ import Parking.External.UConcentration
 import Parking.Support.SubGaussianMoment
 import Parking.Support.FinsetReindex
 import Parking.Support.LinBox
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 
 /-!
 # The U-concentration estimate, proved

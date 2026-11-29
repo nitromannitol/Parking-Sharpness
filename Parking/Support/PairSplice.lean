@@ -1,5 +1,5 @@
 import Mathlib
-import LatticeProb.Prob.SpliceAvg
+import LatticeProb.Prob.ProductMeasuresAndResampling.SpliceAvg
 
 /-!
 # Splicing a pair of independent fields

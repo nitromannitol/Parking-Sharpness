@@ -1,4 +1,4 @@
-import LatticeProb.WhiteNoise
+import LatticeProb.Prob.SpaceTimeWhiteNoise.WhiteNoise
 import Parking.Support.Continuum
 import Parking.Support.NearestMollifier
 

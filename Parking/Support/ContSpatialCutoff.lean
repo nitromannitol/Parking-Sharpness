@@ -1,5 +1,5 @@
 import Parking.Support.ContValueLipschitz
-import LatticeProb.Prob.BrownianExitTime
+import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
 
 /-!
 # The cutoff construction for the continuum spatial value

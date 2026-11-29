@@ -1,11 +1,11 @@
-import LatticeProb.Prob.Laplace
-import LatticeProb.Prob.ExpTail
+import LatticeProb.Prob.MomentInequalities.Laplace
+import LatticeProb.Prob.MomentInequalities.ExpTail
 import Parking.Support.CriticalLawReal
 import Parking.Support.SparseLaw
-import LatticeProb.Prob.ConvexProduct
+import LatticeProb.Prob.MomentInequalities.ConvexProduct
 import Parking.Support.UConvex
 import Parking.Support.UFinite
-import LatticeProb.Prob.MapPi
+import LatticeProb.Prob.ProductMeasuresAndResampling.MapPi
 
 /-!
 # Sparse-law convex comparison and the dimension-four sandpile bound

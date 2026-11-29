@@ -1,5 +1,5 @@
 import Parking.Support.TightKolmogorov
-import LatticeProb.Prob.KolmogorovBound
+import LatticeProb.Prob.KolmogorovChentsovContinuity.KolmogorovBound
 
 /-!
 # Equicontinuity and boundedness in probability of the reward field

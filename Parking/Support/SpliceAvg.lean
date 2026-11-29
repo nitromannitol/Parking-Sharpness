@@ -1,5 +1,5 @@
 import Mathlib
-import LatticeProb.Prob.SpliceAvg
+import LatticeProb.Prob.ProductMeasuresAndResampling.SpliceAvg
 
 /-!
 # Averaging a functional over part of the randomness

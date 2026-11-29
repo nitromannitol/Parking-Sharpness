@@ -1,6 +1,6 @@
 import Parking.Support.OrientedLayerIndependence
 import Parking.Support.OrientedInstructionIntegral
-import LatticeProb.Prob.Exposure
+import LatticeProb.Prob.ProductMeasuresAndResampling.Exposure
 
 /-!
 # Finite family of incoming instructions

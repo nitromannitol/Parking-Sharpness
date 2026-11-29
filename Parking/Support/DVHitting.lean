@@ -1,7 +1,7 @@
 import Parking.Support.DVRateScaling
-import LatticeProb.Walk.LocalCLTWindow
-import LatticeProb.Walk.IntersectionMoment
-import LatticeProb.Walk.SRWPos
+import LatticeProb.Walk.LocalLimitTheorem.LocalCLTWindow
+import LatticeProb.Walk.SimpleRandomWalkKernels.IntersectionMoment
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWPos
 
 /-!
 # Hitting a dense part of a box

@@ -1,6 +1,6 @@
 import Parking.Support.Invariance
-import LatticeProb.Prob.PiSum
-import LatticeProb.Prob.Translation
+import LatticeProb.Prob.ProductMeasuresAndResampling.PiSum
+import LatticeProb.Prob.ProductMeasuresAndResampling.Translation
 
 /-!
 # Ergodicity of translations on the driving data

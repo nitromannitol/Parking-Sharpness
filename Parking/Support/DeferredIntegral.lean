@@ -1,7 +1,7 @@
 import Parking.Support.Measurability
 import Parking.Support.Deferred
-import LatticeProb.Prob.Coordinate
-import LatticeProb.Invariance
+import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
+import LatticeProb.Parking.Invariance
 
 /-!
 # The second clause of `lem:deferred`

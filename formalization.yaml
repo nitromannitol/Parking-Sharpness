@@ -50,13 +50,13 @@ related_formalizations:
       The shared library Lattice-Probability (LatticeProb): the lattice, the
       simple random walk and its Green functions, the particle-hole process
       and the toolkits for results that do not depend on the parking model.
-      Pinned git dependency at commit 89de1230d02e1a737a9c7ecd776d34070be014ee.
+      Pinned git dependency at commit 4813e841be22ce80bb1ad2d24ba606a63eb98b8a.
   - id: "https://github.com/nitromannitol/Divisible-Sandpile-Percolation"
     relationship: "builds-on"
     note: >-
       The formalization (Sandpile) of the divisible sandpile paper that this
       paper quotes its growth estimate from.  Pinned git dependency at commit
-      8470df06ae1c7847decf57f86b741bc7a4fc5d2e; the growth of the mean
+      9efa932d67e959d4904752fce21a8fd576a6fa17; the growth of the mean
       divisible sandpile odometer is proved from it with no hypothesis, its
       continuum stopping stability supplies the oriented and spatial stopping
       inputs and the spatial odometer scaling limit, and it proves every

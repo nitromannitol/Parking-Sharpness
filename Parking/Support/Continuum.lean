@@ -1,5 +1,5 @@
 import Parking.Support.Range
-import LatticeProb.WhiteNoise
+import LatticeProb.Prob.SpaceTimeWhiteNoise.WhiteNoise
 
 /-!
 # Continuum objects of Section 8

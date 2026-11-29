@@ -1,4 +1,4 @@
-import LatticeProb.Rank
+import LatticeProb.Combinatorics.Finset.Rank
 
 /-!
 # Pairing opposite finite lists by priority

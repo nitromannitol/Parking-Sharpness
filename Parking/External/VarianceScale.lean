@@ -1,5 +1,5 @@
 import Parking.Support.NearestCriticalModel
-import LatticeProb.Walk.SRWGreenSup
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWGreenSup
 
 /-!
 # Variance and correlation estimates

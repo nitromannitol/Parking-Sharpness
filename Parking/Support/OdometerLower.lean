@@ -1,6 +1,6 @@
 import Parking.Support.SecondMoment
 import Parking.Frozen.Master
-import LatticeProb.Prob.PaleyZygmund
+import LatticeProb.Prob.MomentInequalities.PaleyZygmund
 
 /-!
 # The Paley-Zygmund odometer lower bound

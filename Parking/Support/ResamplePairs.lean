@@ -1,5 +1,5 @@
 import Parking.Support.Resample
-import LatticeProb.Prob.CoordIntegral
+import LatticeProb.Prob.ProductMeasuresAndResampling.CoordIntegral
 
 /-!
 # Step 3 of `lem:critical-density`: independence across sites

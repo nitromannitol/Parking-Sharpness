@@ -1,4 +1,4 @@
-import LatticeProb.ExtendedMapping
+import LatticeProb.Prob.MarkovAndConditionalLaws.ExtendedMapping
 
 /-!
 # The extended continuous mapping theorem, real parameter

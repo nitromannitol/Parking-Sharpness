@@ -1,12 +1,12 @@
 import Parking.Support.Near
-import LatticeProb.Prob.ConvexOrder
-import LatticeProb.Prob.Laplace
-import LatticeProb.Prob.ExpTail
+import LatticeProb.Prob.MomentInequalities.ConvexOrder
+import LatticeProb.Prob.MomentInequalities.Laplace
+import LatticeProb.Prob.MomentInequalities.ExpTail
 import Parking.Support.CriticalLawReal
-import LatticeProb.Prob.ConvexProduct
+import LatticeProb.Prob.MomentInequalities.ConvexProduct
 import Parking.Support.UConvex
-import LatticeProb.Prob.MapPi
-import LatticeProb.Prob.NearFamily
+import LatticeProb.Prob.ProductMeasuresAndResampling.MapPi
+import LatticeProb.Prob.MomentInequalities.NearFamily
 
 /-!
 # The law of the recentred scenery (`parking.tex:2744-2747`)

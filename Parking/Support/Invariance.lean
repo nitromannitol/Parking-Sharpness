@@ -1,5 +1,5 @@
 import Parking.Support.Equivariance
-import LatticeProb.Invariance
+import LatticeProb.Parking.Invariance
 
 /-!
 # Translation invariance of the driving data

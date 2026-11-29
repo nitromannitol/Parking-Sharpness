@@ -22,8 +22,8 @@ the paper and `PROOF.md` describes the proof and the Lean tree.
 |---|---|
 | Lean toolchain | `leanprover/lean4:v4.35.0-rc2` |
 | Mathlib revision | `065356127b1dc0016f66b7283ce0ce2c4055aa55` |
-| Lattice-Probability revision | `89de1230d02e1a737a9c7ecd776d34070be014ee` |
-| Divisible-Sandpile-Percolation revision | `8470df06ae1c7847decf57f86b741bc7a4fc5d2e` |
+| Lattice-Probability revision | `4813e841be22ce80bb1ad2d24ba606a63eb98b8a` |
+| Divisible-Sandpile-Percolation revision | `9efa932d67e959d4904752fce21a8fd576a6fa17` |
 | Paper (`paper/parking.tex`) SHA-256 | `4aa03aee7c30e24bffc9a4e8220f775b5c71706e694dcd9bcffc865c8135d3a0` |
 | Build | succeeded, 11849 jobs |
 | Build warnings in this repository's modules | 0 |

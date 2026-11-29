@@ -1,5 +1,5 @@
 import Parking.Support.Oriented
-import LatticeProb.Walk.Series
+import LatticeProb.Walk.SimpleRandomWalkKernels.Series
 
 /-!
 # Two-sided norm estimates for the central binomial term

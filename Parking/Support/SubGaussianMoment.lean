@@ -1,4 +1,4 @@
-import LatticeProb.Prob.WeightedConc
+import LatticeProb.Prob.MomentInequalities.WeightedConc
 
 /-!
 # The `L^q`-moment form of a sub-Gaussian-on-a-range tail bound

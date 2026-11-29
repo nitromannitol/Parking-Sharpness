@@ -1,5 +1,5 @@
 import Parking.Support.TightBoxSupBaseMoment
-import LatticeProb.WeightedJensen
+import LatticeProb.Analysis.WeightedJensen
 import Parking.Support.TightBoxSupTail
 import LatticeProb.Prob.Scaling.PolyGrowth
 

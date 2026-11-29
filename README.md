@@ -266,12 +266,12 @@ theorems and what they use. The dependencies are public repositories, pinned in
 - mathlib: `https://github.com/leanprover-community/mathlib4` at
   `065356127b1dc0016f66b7283ce0ce2c4055aa55`;
 - Lattice-Probability: `https://github.com/nitromannitol/Lattice-Probability` at
-  `89de1230d02e1a737a9c7ecd776d34070be014ee`;
+  `4813e841be22ce80bb1ad2d24ba606a63eb98b8a`;
 - Divisible-Sandpile-Percolation, the formalization of *Quantitative explosion and percolation of
   the divisible sandpile* (Bou-Rabee and Panagiotis, [arXiv:2609.02829](https://arxiv.org/abs/2609.02829)),
   from which the paper quotes Theorem 3.4:
   `https://github.com/nitromannitol/Divisible-Sandpile-Percolation` at
-  `8470df06ae1c7847decf57f86b741bc7a4fc5d2e`.
+  `9efa932d67e959d4904752fce21a8fd576a6fa17`.
 
 The checkers in `tools/` need Python 3 and PyYAML (`pip install pyyaml`); for example,
 `python3 tools/check_manifest.py` checks the pinned statements and `python3 tools/check_axioms.py`

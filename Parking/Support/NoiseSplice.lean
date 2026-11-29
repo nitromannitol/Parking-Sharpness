@@ -1,8 +1,8 @@
 import Parking.Support.PairSplice
 import Parking.Support.Range
 import Parking.Support.Pathwise
-import LatticeProb.Prob.Splice
-import LatticeProb.Invariance
+import LatticeProb.Prob.ProductMeasuresAndResampling.Splice
+import LatticeProb.Parking.Invariance
 import Parking.Support.CovCond
 import Parking.Support.RankDistinct
 

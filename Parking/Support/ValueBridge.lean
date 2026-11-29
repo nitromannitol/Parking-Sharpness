@@ -1,6 +1,6 @@
 import Parking.Support.ContUc
 import Sandpile.Support.ExplBrownianEnvelope
-import LatticeProb.Prob.BrownianPathCoords
+import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
 
 /-!
 # The Parking Brownian value as a sandpile Brownian value

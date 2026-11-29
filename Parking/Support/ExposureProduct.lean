@@ -1,6 +1,6 @@
 import Parking.Support.Exposure
 import Parking.Support.DeferredIntegral
-import LatticeProb.Prob.Exposure
+import LatticeProb.Prob.ProductMeasuresAndResampling.Exposure
 
 /-!
 # The exposure product rule

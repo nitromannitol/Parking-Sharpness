@@ -3,7 +3,7 @@ import Parking.Support.TightGaussianMoment
 import Parking.Support.TightKolmogorov
 import Parking.Support.ScalNoiseModification
 import LatticeProb.Gauss.WhiteNoise
-import LatticeProb.Prob.ChentsovPiModification
+import LatticeProb.Prob.KolmogorovChentsovContinuity.ChentsovPiModification
 
 /-!
 # A continuous modification of the box-clamped noise field
