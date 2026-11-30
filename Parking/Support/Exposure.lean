@@ -276,17 +276,42 @@ theorem ae_stack_nbr_law (hd : 1 ≤ d) (ν : Measure ℤ) [IsProbabilityMeasure
     infer_instance
   exact ae_stack_nbr hd (LatticeProb.iidLaw d ν)
 
+/-- For neighboring instructions, the next odometer equals the exposed field. -/
+theorem U_succ_eq_expOdometer (ω : Data d)
+    (hω : ∀ q : Site d × ℕ, ω.2.1 q ∈ nbrFinset q.1) (k : ℕ) (x : Site d) :
+    U ω (k + 1) x = expOdometer d k ω x := by
+  have hpar := (parallel_of_labelOrder (D := toDriver ω) (labelOrder d) hω).2 k x
+  have hcast : (U ω (k + 1) x : ℤ)
+      = max 0 (ω.1 x + ∑ y ∈ nbrFinset x, (arrivals ω.2.1 y x (U ω k y) : ℤ)) := hpar
+  rw [expOdometer, ← hcast]
+  simp
+
 /-- `U_{k+1}` agrees almost surely with a `G_k`-measurable field. -/
 theorem U_succ_ae_eq_expOdometer (hd : 1 ≤ d) (ν : Measure ℤ) [IsProbabilityMeasure ν]
     (k : ℕ) (x : Site d) :
     (fun ω : Data d => U ω (k + 1) x) =ᵐ[law d ν] fun ω : Data d => expOdometer d k ω x := by
-  refine (ae_stack_nbr_law hd ν).mono fun ω hω => ?_
-  have hpar := (parallel_of_labelOrder (D := toDriver ω) (labelOrder d) hω).2 k x
-  have hcast : (U ω (k + 1) x : ℤ)
-      = max 0 (ω.1 x + ∑ y ∈ nbrFinset x, (arrivals ω.2.1 y x (U ω k y) : ℤ)) := hpar
-  show U ω (k + 1) x = expOdometer d k ω x
-  rw [expOdometer, ← hcast]
-  simp
+  exact (ae_stack_nbr_law hd ν).mono fun ω hω => U_succ_eq_expOdometer ω hω k x
+
+/-- On samples with neighboring instructions, the whole next odometer is measurable
+for the pullback of the exposure σ-algebra. -/
+theorem measurable_U_succ_expFiltration (k : ℕ) :
+    Measurable[MeasurableSpace.comap
+      (Subtype.val : {ω : Data d // ∀ q : Site d × ℕ, ω.2.1 q ∈ nbrFinset q.1} → Data d)
+      (expFiltration d k)]
+      (fun ω : {ω : Data d // ∀ q : Site d × ℕ, ω.2.1 q ∈ nbrFinset q.1} =>
+        U ω.1 (k + 1)) := by
+  let : MeasurableSpace {ω : Data d // ∀ q : Site d × ℕ, ω.2.1 q ∈ nbrFinset q.1} :=
+    MeasurableSpace.comap Subtype.val (expFiltration d k)
+  apply measurable_pi_iff.mpr
+  intro x
+  have hcoe : Measurable[MeasurableSpace.comap
+      (Subtype.val : {ω : Data d // ∀ q : Site d × ℕ, ω.2.1 q ∈ nbrFinset q.1} → Data d)
+      (expFiltration d k), expFiltration d k] Subtype.val :=
+    measurable_iff_comap_le.mpr le_rfl
+  have h := (measurable_expOdometer k x).comp hcoe
+  convert h using 1
+  funext ω
+  exact U_succ_eq_expOdometer ω.1 ω.2 k x
 
 end Parking
 
