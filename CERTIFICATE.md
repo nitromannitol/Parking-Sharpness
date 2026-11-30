@@ -25,7 +25,7 @@ the paper and `PROOF.md` describes the proof and the Lean tree.
 | Lattice-Probability revision | `4813e841be22ce80bb1ad2d24ba606a63eb98b8a` |
 | Divisible-Sandpile-Percolation revision | `9efa932d67e959d4904752fce21a8fd576a6fa17` |
 | Paper (`paper/parking.tex`) SHA-256 | `4aa03aee7c30e24bffc9a4e8220f775b5c71706e694dcd9bcffc865c8135d3a0` |
-| Build | succeeded, 11849 jobs |
+| Build | succeeded, 11851 jobs |
 | Build warnings in this repository's modules | 0 |
 | Generated | 2026-11-20 |
 
