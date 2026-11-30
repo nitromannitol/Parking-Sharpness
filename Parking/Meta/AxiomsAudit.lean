@@ -89,3 +89,5 @@ This file is not imported by the library root; the report runs when it is built 
 #print axioms Parking.External.donskerVaradhanRange_holds
 #print axioms Parking.subcritical_tail_of_donskerVaradhan
 #print axioms Parking.abs_cov_le_derivWithin
+#print axioms Parking.U_succ_eq_expOdometer
+#print axioms Parking.measurable_U_succ_expFiltration

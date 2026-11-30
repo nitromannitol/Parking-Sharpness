@@ -326,9 +326,11 @@ states, up to the notation below.
   alone.  On the complement a permutation of the labels `(0,0), …, (0,k-1)` can
   move an index below `η(0)` to an index above it, and the two laws differ
   there.
-- `lem-exposure`: the measurability of `U_{k+1}` for the exposure filtration is
-  asserted almost surely, as the existence of a `\mathcal G_k`-measurable field
-  that `U_{k+1}` agrees with off a null set.  For a realization whose
+- `lem-exposure`: `Parking.measurable_U_succ_expFiltration` proves literal
+  measurability of the whole `U_{k+1}` field on the nearest-neighbor sample space,
+  with the pullback of the exposure filtration. On the ambient data space the
+  frozen declaration gives a `\mathcal G_k`-measurable field that `U_{k+1}` agrees
+  with off a null set. For a realization whose
   instructions are not neighbours of the site carrying them, a particle can
   stand at a site it is not a candidate for, where it reads the instruction of
   index exactly `U_{k+1}` of that site, which no generator of the filtration
@@ -599,7 +601,7 @@ limit is proved, Theorem 1.1 also holds by the route of the paper,
 | `lem-nearest-close-pair` | `Parking.Frozen.nearest_close_pair` | `parking.tex:2199-2204`, `lem:nearest-close-pair` | PROVED |
 | `lem-gamma-sum` | `Parking.Frozen.gamma_sum` | `parking.tex:1057-1062`, `lem:gamma-sum` | PROVED |
 | `ext-green-gradient` | `Parking.External.GreenGradient` | `parking.tex:1030-1034`, `eq:green-gradient` | SEALED |
-| `lem-exposure` | `Parking.Frozen.exposure` | `parking.tex:1107-1115`, `lem:exposure` | PROVED |
+| `lem-exposure` | `Parking.Frozen.exposure`, `Parking.measurable_U_succ_expFiltration` (measurability clause) | `parking.tex:1107-1115`, `lem:exposure` | PROVED |
 | `lem-density-compare` | `Parking.Frozen.density_compare` | `parking.tex:811-821`, `lem:density-compare` | PROVED |
 | `lem-transport` | `Parking.Frozen.transport` | `parking.tex:741-753`, `lem:transport` | PROVED |
 | `lem-range-lower` | `Parking.Frozen.range_lower` | `parking.tex:2295-2303`, `lem:range-lower` | PROVED |
