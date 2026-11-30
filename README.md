@@ -109,21 +109,14 @@ means `E U_n(0)` and `E u_n(0)`, and `Parking.S` is `S_t`. `Parking.CriticalLaw 
 assumptions of Theorem 1.2. `Parking.meanUlimit` is `E U_∞(0)`, a lower integral in `ℝ≥0∞`, so an
 infinite odometer has the value `⊤`.
 
-[`Parking/MainTheorems.lean`](Parking/MainTheorems.lean) states the same eight results with the
-quoted results that their proofs use as explicit hypotheses, for example `Parking.master`.
-
 ## All numbered results
 
 The paper has 45 numbered theorems, lemmas, propositions and corollaries. The table lists each with
 the Lean declaration that proves it. Four rest on other works: Lemma 3.1, Theorem 3.4 and Lemma 4.5
 are quoted, and Lemma 6.1 is deduced from a remark of Bou-Rabee and Panagiotis. All four are proved
-here.
-
-The declarations of ten results take the quoted results that their proofs use as explicit
-hypotheses: Propositions 4.6, 6.3, 7.1, 8.1, 8.3 and 10.4, Theorems 6.2 and 7.2, and Lemmas 8.2 and
-10.3. Each of these quoted results is proved in the repository with no hypothesis, and
-[`ASSUMPTIONS.md`](ASSUMPTIONS.md) and [`CERTIFICATE.md`](CERTIFICATE.md) name the proofs. These ten
-results therefore also hold with no hypothesis beyond those of the paper.
+here. The declarations of ten results (Propositions 4.6, 6.3, 7.1, 8.1, 8.3 and 10.4, Theorems 6.2
+and 7.2, and Lemmas 8.2 and 10.3) take these quoted results as hypotheses, and each is proved in
+[`Parking/External/`](Parking/External/).
 
 | Paper | Lean declaration | Content |
 | --- | --- | --- |
@@ -142,18 +135,18 @@ results therefore also hold with no hypothesis beyond those of the paper.
 | Lemma 2.5 | `Parking.Frozen.transport` | `E A_t(0) = S_t`, `E U_n(0) = Σ_{s<n} S_s`, and the particles at the origin are exchangeable. |
 | Lemma 2.6 | `Parking.Frozen.activity_holes` | `E A_t(0) − E H_t(0) = E η(0)`. |
 | Lemma 2.7 | `Parking.Frozen.density_compare` | `0 ≤ S̃_t − S_t ≤ E η̃(0) − E η(0)` for coupled configurations `η ≤ η̃`. |
-| Lemma 3.1 | `Parking.External.stopping` | Quoted from Bou-Rabee, Peres and Sava-Huss: `u_n(x)` is the value of an optimal stopping problem for the walk. |
+| Lemma 3.1 | `Parking.External.stopping` | `u_n(x)` is the value of an optimal stopping problem for the walk (Bou-Rabee, Peres and Sava-Huss). |
 | Theorem 3.2 | `Parking.Frozen.comparison` | `u_n(x) ≤ E[U_n(x) \| η]`. |
-| Theorem 3.4 | `Parking.External.sandpileGrowth_holds` | Quoted from Bou-Rabee and Panagiotis: the growth of `E u_n(0)` for i.i.d. real mean-zero `η`. |
+| Theorem 3.4 | `Parking.External.sandpileGrowth_holds` | The growth of `E u_n(0)` for i.i.d. real mean-zero `η` (Bou-Rabee and Panagiotis). |
 | Lemma 4.1 | `Parking.Frozen.pathwise_comparison` | `\|U_n(x) − u_n(x)\| ≤ 2 w*_n(x)`. |
 | Lemma 4.2 | `Parking.Frozen.gamma_sum` | `Σ_y sup_{m≤n} Γ_m(y) ≤ C κ_d(n)`. |
 | Lemma 4.3 | `Parking.Frozen.exposure` | Unread instructions are independent given the exposed ones. |
 | Lemma 4.4 | `Parking.Frozen.w_martingale` | `w_n(0)` is a sum of martingale differences with bounded increments. |
-| Lemma 4.5 | `Parking.External.bernstein` | Quoted from Pinelis: Rosenthal–Burkholder and Bernstein moment bounds for martingale sums. |
+| Lemma 4.5 | `Parking.External.bernstein` | Rosenthal–Burkholder and Bernstein moment bounds for martingale sums (Pinelis). |
 | Proposition 4.6 | `Parking.Frozen.w_moment` | `Lʳ` bounds on `w_m(0)` and `w*_n(0)`. |
 | Lemma 5.1 | `Parking.Frozen.critical_density` | At the critical density, `liminf t S_t ≥ c` and `E U_n(0) ≥ c log n − C`. |
 | Corollary 5.2 | `Parking.Frozen.cor_critical` | `E U_n(0) ≥ max{E u_n(0), c log n − C}`. |
-| Lemma 6.1 | `Parking.External.uConcentration` | From a remark of Bou-Rabee and Panagiotis: concentration of `v_n(0)` for a general finite-range kernel. |
+| Lemma 6.1 | `Parking.External.uConcentration` | Concentration of `v_n(0)` for a general finite-range kernel (a remark of Bou-Rabee and Panagiotis). |
 | Theorem 6.2 | `Parking.Frozen.upper` | `E U_n(0) ≤ C (E u_n(0) + log n)`, and its `Lʳ` form. |
 | Proposition 6.3 | `Parking.Frozen.everyone_settles` | Every particle settles and every hole is filled, but `U_∞(x) = ∞`. |
 | Proposition 7.1 | `Parking.Frozen.discrepancy` | `d ≤ 3`: `Lʳ` bounds on `U_n(0) − u_n(0)` and a tail bound. |
@@ -219,7 +212,7 @@ The unmodified arXiv source is [`paper/parking-arxiv.tex`](paper/parking-arxiv.t
 [`ledger/manifest.yaml`](ledger/manifest.yaml) pins the text of 80 Lean
 statements, and of the paper source `paper/parking.tex`, by their SHA-256.  The
 80 statements are 67 theorems, all proved, and 13 results of other works,
-stated as propositions in `Parking/External/` and each proved by a theorem named in
+stated in `Parking/External/` and each proved by a theorem named in
 [`CERTIFICATE.md`](CERTIFICATE.md).  No proof depends on `sorryAx`, which
 `python3 tools/check_axioms.py` confirms.  This paragraph is generated from the manifest by
 `python3 tools/sync_docs.py`.
@@ -233,8 +226,9 @@ stated as propositions in `Parking/External/` and each proved by a theorem named
   the axioms of the main theorems in both forms: exactly `propext`, `Classical.choice` and
   `Quot.sound`. [`CERTIFICATE.md`](CERTIFICATE.md) records the axioms of every pinned statement.
 - **Independent check of the statements.** Each main theorem has two comparator pairs in
-  [`ParkingAudit/`](ParkingAudit/): one restates it with the quoted results as hypotheses, and one,
-  named `<Pair>Unconditional`, restates it with none. Each `Challenge.lean` rebuilds the model from
+  [`ParkingAudit/`](ParkingAudit/): `<Pair>Unconditional` restates it as above, and `<Pair>` restates
+  the form in [`Parking/MainTheorems.lean`](Parking/MainTheorems.lean), which takes the quoted results
+  as hypotheses. Each `Challenge.lean` rebuilds the model from
   mathlib alone and states the theorem; the `Solution.lean` proves it from the library.
   [leanprover/comparator](https://github.com/leanprover/comparator) checks that the two statements
   agree, that only the standard axioms are used, and replays the proof through an independent
@@ -301,7 +295,6 @@ A pair passes when the comparator prints `Your solution is okay!`.
 Parking.lean                     the root module
 Parking/
   MainTheoremsUnconditional.lean the eight main theorems; one file each in Unconditional/
-  MainTheorems.lean              the same results, with the quoted results as hypotheses
   Basic.lean                     the model: the law, the odometers U and u, their means
   Frozen/                        the statements of the numbered results and their proofs, one per file
   External/                      the quoted results, each a proposition, and their proofs

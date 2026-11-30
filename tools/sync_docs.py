@@ -69,7 +69,7 @@ def status_block(nodes: list[dict], paper: str) -> str:
         f"[`ledger/manifest.yaml`](ledger/manifest.yaml) pins the text of {len(nodes)} Lean\n"
         f"statements, and of the paper source `{paper}`, by their SHA-256.  The\n"
         f"{len(nodes)} statements are {thm}, and {len(cited)} results of other works,\n"
-        f"stated as propositions in `Parking/External/` and each proved by a theorem named in\n"
+        f"stated in `Parking/External/` and each proved by a theorem named in\n"
         f"[`CERTIFICATE.md`](CERTIFICATE.md).")
     if not unproved:
         body += (
