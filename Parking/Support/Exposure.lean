@@ -22,12 +22,12 @@ follow, and they are what the rest of Section 5 uses.
   odometer of the closed recursion `eq:parallel`, is `G_k`-measurable, and it
   agrees almost surely with `U_{k+1}`.
 
-The last statement is almost sure and not pathwise, and no pathwise statement
-about `U_{k+1}` is available.  A particle standing at
-a site it is not a candidate for reads the instruction of index exactly
-`U_{t+1}(y)`, which no generator records, and its later position depends on
-that instruction.  Under the law the instructions are neighbours of their site,
-which is what forbids that, so the two odometers agree almost surely.
+On samples whose instructions always point to neighbours, the closed recursion
+agrees pointwise with `U_{k+1}`. The whole next-round odometer is therefore
+measurable for the pullback of `G_k` to this sample space. These samples have
+full probability under the model law. The ambient data type also allows steps
+to other sites. At a site where a particle is ineligible to park, its later
+position can depend on the first unrecorded instruction of index `U_{t+1}(y)`.
 -/
 
 open LatticeProb (measurable_of_countable_partition)
