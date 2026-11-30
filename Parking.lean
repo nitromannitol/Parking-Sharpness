@@ -62,6 +62,7 @@ import Parking.Support.LinMeanMoment
 import Parking.Support.LinGridGap
 import Parking.Support.Exposure
 import Parking.Support.ExposureProduct
+import Parking.Support.ExposureFullLaw
 import Parking.Support.ErrorUnroll
 import Parking.Support.WMartingale
 import Parking.Support.WExploration

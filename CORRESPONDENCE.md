@@ -335,7 +335,11 @@ states, up to the notation below.
   stand at a site it is not a candidate for, where it reads the instruction of
   index exactly `U_{k+1}` of that site, which no generator of the filtration
   records.  Such realizations are null, and the almost-sure form is what the
-  proof of `lem:w-martingale` uses.
+  proof of `lem:w-martingale` uses. `Parking.unreadStack_map_restrict_eq_smul`
+  gives the full conditional law of the unused instructions. Reindex each stack
+  starting at its current odometer. On every event of the exposure filtration,
+  the joint law of these shifted stacks is the event's mass times the original
+  product law.
 - `prop-everyone-settles`: "settles after finitely many rounds" is a time past
   which the property holds at every later round, and "infinitely many distinct
   particles leave every site" says the particle stands elsewhere after the next

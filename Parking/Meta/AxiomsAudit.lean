@@ -12,6 +12,7 @@ import Parking.External.SpatialStoppingStabilityUnconditional
 import ParkingAudit.SubcriticalTailUnconditional.Solution
 import Parking.External.DonskerVaradhanProved
 import Parking.Support.TiltCov
+import Parking.Support.ExposureFullLaw
 
 /-!
 # Axioms audit
@@ -91,3 +92,9 @@ This file is not imported by the library root; the report runs when it is built 
 #print axioms Parking.abs_cov_le_derivWithin
 #print axioms Parking.U_succ_eq_expOdometer
 #print axioms Parking.measurable_U_succ_expFiltration
+#print axioms Parking.unreadStack
+#print axioms Parking.measurable_unreadStack
+#print axioms Parking.exposure_core_measure
+#print axioms Parking.unreadStack_measure_of_fixed
+#print axioms Parking.unreadStack_cylinder_measure
+#print axioms Parking.unreadStack_map_restrict_eq_smul
