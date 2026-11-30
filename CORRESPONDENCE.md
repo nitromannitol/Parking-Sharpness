@@ -601,7 +601,7 @@ limit is proved, Theorem 1.1 also holds by the route of the paper,
 | `lem-nearest-close-pair` | `Parking.Frozen.nearest_close_pair` | `parking.tex:2199-2204`, `lem:nearest-close-pair` | PROVED |
 | `lem-gamma-sum` | `Parking.Frozen.gamma_sum` | `parking.tex:1057-1062`, `lem:gamma-sum` | PROVED |
 | `ext-green-gradient` | `Parking.External.GreenGradient` | `parking.tex:1030-1034`, `eq:green-gradient` | SEALED |
-| `lem-exposure` | `Parking.Frozen.exposure`, `Parking.measurable_U_succ_expFiltration` (measurability clause) | `parking.tex:1107-1115`, `lem:exposure` | PROVED |
+| `lem-exposure` | `Parking.Frozen.exposure` | `parking.tex:1107-1115`, `lem:exposure` | PROVED |
 | `lem-density-compare` | `Parking.Frozen.density_compare` | `parking.tex:811-821`, `lem:density-compare` | PROVED |
 | `lem-transport` | `Parking.Frozen.transport` | `parking.tex:741-753`, `lem:transport` | PROVED |
 | `lem-range-lower` | `Parking.Frozen.range_lower` | `parking.tex:2295-2303`, `lem:range-lower` | PROVED |
