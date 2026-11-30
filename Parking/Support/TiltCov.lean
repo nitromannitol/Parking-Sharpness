@@ -378,6 +378,50 @@ theorem abs_cov_le_deriv {d : ℕ} (hd : 1 ≤ d) {ν : Measure ℤ} [IsProbabil
     (uniqueDiffOn_Icc hθ lam ⟨hlam0, le_of_lt hlamθ⟩).eq_deriv _ hD.hasDerivWithinAt hderiv
   exact ⟨hbound.1, by rw [huniq]; exact hbound.2⟩
 
+/-- The covariance bound on the closed interval of tilts.  The derivative is
+within `[0, θ]`, giving the right derivative at zero and the usual derivative
+at positive tilts below `θ`. -/
+theorem abs_cov_le_derivWithin (d : ℕ) (hd : 1 ≤ d) (ν : Measure ℤ)
+    (hprob : IsProbabilityMeasure ν) (hint : Integrable (fun k : ℤ => |(k : ℝ)|) ν)
+    (θ : ℝ) (hθ : 0 < θ)
+    (hexp : Integrable (fun k : ℤ => Real.exp (θ * k)) ν)
+    (lam₁ : ℝ) (_hlam₁ : 0 < lam₁) (hlam₁θ : lam₁ < θ)
+    (hnonpos : ∀ s ∈ Set.Icc 0 lam₁,
+      Integrable (fun k : ℤ => (k : ℝ)) (tiltLaw ν s) ∧
+      ∫ k, (k : ℝ) ∂(tiltLaw ν s) ≤ 0)
+    (lam : ℝ) (hlam : lam ∈ Set.Icc 0 lam₁)
+    (N : Finset (Site d)) (ω₀ : PData d) (F Z : PData d → ℝ)
+    (hFN : DependsOn N F) (hZN : DependsOn N Z)
+    (hFrel : RelabelInvariant F) (hZrel : RelabelInvariant Z)
+    (hFm : Measurable F) (hZm : Measurable Z)
+    (hF01 : ∀ ω, F ω ∈ Set.Icc (0 : ℝ) 1)
+    (hFmono : ∀ (x₀ : Site d) (ω : PData d), F ω ≤ F (addAt x₀ ω))
+    (_hZ0 : ∀ ω, 0 ≤ Z ω)
+    (hZint : Integrable Z (restrictLaw d N (tiltLaw ν lam) ω₀))
+    (hZanti : ∀ (x₀ : Site d) (ω : PData d), Z (addAt x₀ ω) ≤ Z ω)
+    (hZlip : ∀ (x₀ : Site d) (ω : PData d),
+      |Z (addAt x₀ ω) - Z ω| ≤ 1 ∧ |Z (delAt x₀ ω) - Z ω| ≤ 1) :
+    HasDerivWithinAt (fun s => ∫ ω, F ω ∂(restrictLaw d N (tiltLaw ν s) ω₀))
+      (derivWithin (fun s => ∫ ω, F ω ∂(restrictLaw d N (tiltLaw ν s) ω₀))
+        (Set.Icc 0 θ) lam) (Set.Icc 0 θ) lam ∧
+    Integrable (fun ω => F ω * Z ω) (restrictLaw d N (tiltLaw ν lam) ω₀) ∧
+    |cov (restrictLaw d N (tiltLaw ν lam) ω₀) F Z| ≤
+      3 * derivWithin (fun s => ∫ ω, F ω ∂(restrictLaw d N (tiltLaw ν s) ω₀))
+        (Set.Icc 0 θ) lam := by
+  let : IsProbabilityMeasure ν := hprob
+  have hlamθ : lam < θ := lt_of_le_of_lt hlam.2 hlam₁θ
+  obtain ⟨hmeanint, hmeanle⟩ := hnonpos lam hlam
+  have : IsProbabilityMeasure (tiltLaw ν lam) :=
+    tiltLaw_isProbability (integrable_exp_tilt hexp hlam.1 (le_of_lt hlamθ))
+  have hbound := abs_cov_restrictLaw_le hd hFN hFrel.1 hFrel.2 hZN hZrel.1 hZrel.2
+    hFm hZm hF01 hFmono hZanti (fun x ω => (hZlip x ω).1)
+    (fun x ω => (hZlip x ω).2) hmeanint.abs hmeanle hZint
+  have hderiv := hasDerivWithinAt_integral_restrictLaw hd hint hexp hlam.1 hlamθ hmeanint
+    N ω₀ hFN hFm hF01
+  have heq := hderiv.derivWithin (uniqueDiffOn_Icc hθ lam ⟨hlam.1, le_of_lt hlamθ⟩)
+  rw [heq]
+  exact ⟨hderiv, hbound⟩
+
 /-- **The two-sided derivative at an interior tilt.**  For `0 < λ < θ` the set
 `Set.Icc 0 θ` is a neighbourhood of `λ`, so the derivative within it is a
 derivative.  This is the form `thm:subcritical` uses, where the differential

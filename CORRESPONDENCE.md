@@ -140,6 +140,12 @@ states, up to the notation below.
   the `k` particles of a site with count `k` and deletes one of them, which is
   what both clauses record.
 
+  `Parking.abs_cov_le_derivWithin` supplies the derivative in the covariance
+  bound on the entire interval `[0, λ₁]`.  It identifies the derivative within
+  `[0, θ]` with the finite sum of count covariances.  At zero this is the right
+  derivative; for positive `λ ≤ λ₁ < θ` it is the usual two-sided derivative.
+  The frozen statement instead takes a two-sided derivative as a hypothesis.
+
   Invariance under EVERY permutation of the labels would be a strictly stronger
   hypothesis: the indicator that one of the `η(x)` particles at a site has a
   positive first increment is symmetric in the particles present, monotone
