@@ -9,13 +9,10 @@ A Lean 4 formalization of the paper
 > [*Sharpness and critical scaling of parking*](https://arxiv.org/abs/2609.02820),
 > arXiv:2609.02820 (2026).
 
-The paper studies particles that perform random walks on `ℤᵈ` and settle at the first free hole
-they reach, a model that contains the parking model of cars and parking spots. When particles and
-holes have the same density, it finds how fast the number of steps taken from a site grows, in every
-dimension; below that density, it bounds the settling time by stretched exponentials. Every
-numbered result of the paper is proved in Lean with only the standard axioms, and so are the results
-it quotes from other works. The main theorems therefore hold with no assumption beyond those of the
-paper.
+Particles on $\mathbb Z^d$ perform random walks and settle at the first empty hole they reach.
+At equal particle and hole densities, the paper finds the growth rate of the expected number of steps taken from a site.
+Below the critical density, the settling-time tail has stretched-exponential bounds with exponent $d/(d+2)$.
+Lean proves every numbered result under the paper's hypotheses.
 
 ## The paper
 
