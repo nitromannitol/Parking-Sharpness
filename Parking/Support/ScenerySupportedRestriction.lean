@@ -4,7 +4,7 @@ import Parking.Support.ScenerySupportedMeasurable
 # Restriction of supported scenery functionals
 
 Scenery pairings on nested support balls agree under the inclusion of their test spaces.
--/-
+-/
 
 open LatticeProb.Walk (sceneryBox)
 open LatticeProb
