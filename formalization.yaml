@@ -24,6 +24,9 @@ project:
     - "Ahmed Bou-Rabee"
   license: "Apache-2.0"
 
+classification:
+  arxiv: ["math.PR"]
+
 sources:
   - title: "Sharpness and critical scaling of parking"
     authors:
